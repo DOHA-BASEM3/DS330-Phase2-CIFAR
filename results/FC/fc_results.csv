@@ -1,0 +1,2 @@
+Model,Parameters,Trained Parameters,Val Accuracy (%),Test Accuracy (%),Time (s),Observation
+Fully Connected Baseline,1640330,1640330,53.38,,180.97,Signs of overfitting after epoch 6
