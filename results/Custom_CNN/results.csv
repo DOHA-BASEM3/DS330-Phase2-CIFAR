@@ -1,0 +1,2 @@
+Model,Parameters,Trained parameters,Val accuracy,Test accuracy,Time (s),Observation
+Custom CNN,113738,113738,75.48,73.69,1282.4,Mild signs of overfitting
