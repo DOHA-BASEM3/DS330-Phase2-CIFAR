@@ -1,0 +1,18 @@
+{
+  "fe": {
+    "best_epoch": 6,
+    "best_val_accuracy": 86.54,
+    "training_time": 1019.5670462529997,
+    "completed_epochs": 6,
+    "model_sha256": "4202e1a0209c5bed386d9bd3835b7a2177efbac1c45649a6d98b1944f74c8b3b",
+    "history_sha256": "1552009594e9fe9877f81ed2188bdac214a9ef0fa6491261cc4f0ec4eeb203c6"
+  },
+  "ft": {
+    "best_epoch": 3,
+    "best_val_accuracy": 94.06,
+    "training_time": 1486.56121589,
+    "completed_epochs": 6,
+    "model_sha256": "6fd950da49a1e75dffa60b7e5e0fe27eba016bcfc000063827dca5505bae5a52",
+    "history_sha256": "4fe1762b8d52bc668063e4efa4e7f75122e5d115032a53a0ee69924ca57ca20e"
+  }
+}
